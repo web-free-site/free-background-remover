@@ -12,9 +12,9 @@ import { SITE_NAME, SITE_URL } from "./config/site";
 
 const ROUTE_META: Record<string, { title: string; description: string }> = {
   "/": {
-    title: `${SITE_NAME} — Remove Photo Background Free, In Your Browser`,
+    title: "Free Background Remover — Remove Image Backgrounds Online, No Sign-Up",
     description:
-      "Free automatic background removal. No upload, no sign-up. Download transparent PNGs — processing stays on your device.",
+      "Remove image backgrounds free in your browser. AI runs locally with BiRefNet (MIT)—photos are not uploaded. Download transparent PNGs, no account required.",
   },
   "/about": {
     title: `About — ${SITE_NAME}`,

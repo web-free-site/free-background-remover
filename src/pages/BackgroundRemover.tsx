@@ -13,6 +13,7 @@ import { SiteHeader } from "../components/layout/SiteHeader";
 import { SiteFooter } from "../components/layout/SiteFooter";
 import { AdLayout } from "../components/layout/AdLayout";
 import { MODEL_DEFAULT, MODEL_WEBGPU } from "../config/site";
+import { HomepageSeoSection } from "../components/HomepageSeoSection";
 
 interface AppError {
   message: string;
@@ -219,6 +220,8 @@ export function BackgroundRemover() {
               />
             </div>
           </div>
+
+          <HomepageSeoSection />
         </div>
       </AdLayout>
       <SiteFooter />

@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "node scripts/generate-static-html.mjs && vite build && node scripts/inject-hub-legal.mjs",
+    "build": "node scripts/generate-static-html.mjs && vite build && node scripts/inject-homepage-seo.mjs && node scripts/inject-hub-legal.mjs",
     "lint": "eslint .",
     "preview": "vite preview"
   },

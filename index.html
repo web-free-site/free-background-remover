@@ -3,10 +3,10 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Free Background Remover — Remove Photo Background In Your Browser</title>
+    <title>Free Background Remover — Remove Image Backgrounds Online, No Sign-Up</title>
     <meta
       name="description"
-      content="Free automatic background removal. No upload, no sign-up. Transparent PNG download — AI runs locally with BiRefNet (MIT)."
+      content="Remove image backgrounds free in your browser. AI runs locally with BiRefNet (MIT)—photos are not uploaded. Download transparent PNGs, no account required."
     />
     <link rel="canonical" href="https://free-background-remover.web-free.site/" />
     <link rel="alternate" hreflang="en" href="https://free-background-remover.web-free.site/" />
@@ -42,18 +42,42 @@
         "mainEntity": [
           {
             "@type": "Question",
-            "name": "Do you upload my photos?",
+            "name": "Are my photos uploaded to your servers?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "No. Segmentation runs locally in your browser with the MIT-licensed BiRefNet model."
+              "text": "No. Background removal runs entirely in your browser using WebAssembly and ONNX. Your image pixels stay on your device; we do not receive them. The site may load the BiRefNet model weights from a CDN on first visit, but that is model data—not your pictures."
             }
           },
           {
             "@type": "Question",
-            "name": "Is the tool free?",
+            "name": "Which image formats can I use?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Yes. Downloads are free; the site is supported by advertising."
+              "text": "You can drag and drop, paste, or select JPEG, JPG, PNG, and WebP files. Sample photos on the homepage are optional demos—you can use your own images in those same formats."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What do I download after processing?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Each processed image downloads as a transparent PNG (filename suffix -no-bg.png). PNG preserves the alpha channel so you can place the cut-out on any background in design tools, slides, or shop listings."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Why does the first visit take longer to load?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The first time you use the tool, your browser downloads the segmentation model (BiRefNet fp16, about 473 MB). Later visits use the browser cache, so startup is much faster. Optional MODNet on WebGPU uses a separate smaller download when you switch models."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is this background remover free?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. There is no sign-up, no watermark on downloads, and no per-image fee. The site is supported by advertising. You should only edit images you have the right to use."
             }
           }
         ]
@@ -67,7 +91,6 @@
     <div id="root">
       <noscript>
         <div style="max-width: 40rem; margin: 2rem auto; font-family: system-ui, sans-serif; padding: 1rem">
-          <h1>Free Background Remover</h1>
           <p>
             Remove photo backgrounds in your browser with no upload. Enable JavaScript to use the tool, or read
             our <a href="/faq/">FAQ</a> and <a href="/about/">about page</a>.
